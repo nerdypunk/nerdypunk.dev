@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my blog.">
+  <meta name="description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my <a href="blog.html">blog</a>.">
   <meta property="og:title" content="NerdyPunkDev">
-  <meta property="og:description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my blog.">
+  <meta property="og:description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my <a href="blog.html">blog</a>.">
   <meta name="twitter:title" content="NerdyPunkDev">
-  <meta name="twitter:description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my blog.">
+  <meta name="twitter:description" content="I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my Twitter and if you want to read my thoughts check out my <a href="blog.html">blog</a>.">
   <title>NerdyPunkDev</title>
   <link rel="icon" type="image/png" sizes="64x64" href="Images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,7 +25,7 @@
     }
   </script>
   <link rel="stylesheet" href="styles.css?v=20261112">
-  <link rel="stylesheet" href="design.css?v=20261112">
+  <link rel="stylesheet" href="design.css?v=20261124">
   <script type="module" src="assets/ldrs/quantum.js"></script>
   <script src="effects.js?v=20261112" defer></script>
   <script type="module" src="contact-art.js"></script>
@@ -122,10 +122,11 @@
                 <div class="hero-panel__intro">
                   <p class="hero-panel__eyebrow">WHATSUP, GREAT TO HAVE YOU HERE</p>
                   <p class="hero-panel__tagline">
-                    I'm NerdyPunkDev, a solo developer who's currently building Spaceman Memories. Feel free to roam around, if you wanna see my work check out my <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer">Twitter</a> and if you want to read my thoughts check out my blog.
+                    <span class="hero-panel__hello">Hi, I'm Tulio but I go by NerdyPunkDev on the web.</span>
+                    I'm a solo developer who's currently building <a href="https://store.steampowered.com/app/2354580/" target="_blank" rel="noreferrer">Spaceman Memories</a>, a JRPG. Feel free to roam around, if you wanna see my work check out my <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer">Twitter</a> and if you want to read my thoughts check out my <a href="blog.html">blog</a>.
                   </p>
                   <p class="hero-panel__tagline">
-                    I'm also the founder and creator of <a href="https://saintmikenode.org" target="_blank" rel="noreferrer">Saint Mike Node</a>, the <a href="https://nerdypunk.github.io/Honduras-Indie-Game-Showcase/" target="_blank" rel="noreferrer">Honduras Indie Game Showcase</a>, <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Pipodojo</a> and <a href="https://copanquest.todosenlaweb.com" target="_blank" rel="noreferrer">CopánQuest</a>. BTW, I'm also an OpenAI Codex Ambassador lol...
+                    I'm also the founder and creator of <a href="https://saintmikenode.org" target="_blank" rel="noreferrer">Saint Mike Node</a>, the <a href="https://nerdypunk.github.io/Honduras-Indie-Game-Showcase/" target="_blank" rel="noreferrer">Honduras Indie Game Showcase</a>, <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Pipodojo</a> and <a href="https://saintmikenode.org/en/todos-en-la-web/directorio/" target="_blank" rel="noreferrer">some other shit</a> lol. BTW, I'm also an OpenAI Codex Ambassador lol...
                   </p>
                 </div>
               </div>
@@ -163,7 +164,7 @@
           <section class="panel lab-panel" id="tinkering" aria-labelledby="lab-title">
             <div class="panel__title" id="lab-title">Edu &amp; Science Lab.exe<span class="section-loader section-loader--lab" aria-hidden="true"></span></div>
             <div class="panel__body">
-              <p class="lab-panel__intro"><span>I like to tinker with ideas, even when I don't know where they'll take me.</span> <span>Here are a couple of those experiments that grew into real projects.</span></p>
+              <p class="lab-panel__intro"><span>I like to tinker with ideas, even when I don't know where they'll take me.</span> <span>Here are a few of those experiments that grew into real projects.</span></p>
               <div class="lab-panel__grid">
                 <div class="video-player lab-video" aria-label="CopánQuest video">
                   <div class="video-player__topbar">
@@ -199,6 +200,24 @@
                     <span data-video-status>READY</span>
                     <span>Pipodojo demo film</span>
                     <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Visit site</a>
+                  </div>
+                </div>
+                <div class="video-player lab-video" aria-label="ReefQuest video">
+                  <div class="video-player__topbar">
+                    <span>Now Playing: ReefQuest</span>
+                    <span>00:59</span>
+                  </div>
+                  <div class="video-player__screen">
+                    <button class="lab-video__facade" type="button" data-video-src="Videos/ReefQuest.mp4" aria-label="Play the ReefQuest video">
+                      <img src="Videos/ReefQuest-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                      <span class="lab-video__play" aria-hidden="true"></span>
+                    </button>
+                    <div class="video-player__scanlines" aria-hidden="true"></div>
+                  </div>
+                  <div class="video-player__controls">
+                    <span data-video-status>READY</span>
+                    <span>ReefQuest demo</span>
+                    <a href="https://reefquest.todosenlaweb.com" target="_blank" rel="noreferrer">Visit site</a>
                   </div>
                 </div>
               </div>

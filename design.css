@@ -103,7 +103,7 @@ body::after {
   background: repeating-linear-gradient(to bottom, rgba(182,217,252,.2) 0 6px, transparent 6px 11px);
   opacity: .35; filter: none;
 }
-.hero-panel__logo { width: min(300px, 88%); height: auto; filter: drop-shadow(2px 2px 0 rgba(255,59,212,.15)); }
+.hero-panel__logo { width: min(220px, 88%); height: auto; filter: drop-shadow(2px 2px 0 rgba(255,59,212,.15)); }
 .hero-panel__eyebrow { color: #c7d3ea; font-size: 11px; letter-spacing: .08em; }
 .hero-panel__tagline, .steam-widget__support p { font: 400 14px/1.8 var(--font-terminal); color: #c7d3ea; text-shadow: none; letter-spacing: 0; }
 .hero-panel__tagline a { white-space: nowrap; color: #7ae2ff; text-decoration: underline; text-decoration-color: rgba(122,226,255,.4); text-underline-offset: 3px; }
@@ -1545,7 +1545,7 @@ body::before { animation: gridFloat 24s steps(112, end) infinite, gridGlitch 8s 
   color: #c7d3ea;
 }
 .lab-panel__intro span { display: block; }
-.lab-panel__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.lab-panel__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .lab-video { height: auto; }
 .lab-video .video-player__controls a {
   color: #7ae2ff;
@@ -1606,6 +1606,10 @@ body::before { animation: gridFloat 24s steps(112, end) infinite, gridGlitch 8s 
   transform: translate(-50%, -50%) scale(1.06);
 }
 .lab-video__facade:focus-visible { outline: 2px solid #7ae2ff; outline-offset: 2px; }
+/* Three across only where each player keeps a usable size; below that they stack. */
+@media (max-width: 1100px) {
+  .lab-panel__grid { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin: 0 auto; }
+}
 @media (max-width: 760px) {
   .lab-panel__grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .lab-panel__intro { margin-bottom: 20px; font-size: 13px; }
@@ -1617,3 +1621,6 @@ body::before { animation: gridFloat 24s steps(112, end) infinite, gridGlitch 8s 
 .hero-panel__tagline a { white-space: normal; }
 .hero-panel__tagline { text-wrap: pretty; }
 .hero-panel__tagline + .hero-panel__tagline { margin-top: 12px; }
+/* The greeting gets its own line only when it fits on one; otherwise it runs on, so a forced break never leaves a hole. */
+.hero-panel__tagline:has(.hero-panel__hello) { container-type: inline-size; }
+@container (min-width: 31em) { .hero-panel__hello { display: block; } }
