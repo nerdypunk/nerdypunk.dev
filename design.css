@@ -1478,9 +1478,11 @@ button.portfolio-cta-btn { font: inherit; cursor: pointer; }
 @media (max-width: 640px) {
   .icon-strip-panel .icon-strip { --links-banner-height: 200px; }
 }
-/* Narrow phones fit four icons per row, which left the ninth alone; three rows of three instead. */
+/* Narrow phones fit four icons per row, which left the last one alone; two rows of five instead,
+   the icons shrinking a little on the narrowest screens. */
 @media (max-width: 400px) {
-  .icon-strip-panel .icon-strip { display: grid; grid-template-columns: repeat(3, 48px); justify-content: center; align-content: center; }
+  .icon-strip-panel .icon-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 48px)); gap: 12px; justify-content: center; align-content: center; }
+  .icon-strip-panel .icon-strip a { width: 100%; height: auto; aspect-ratio: 1; }
 }
 
 /* Shader layers (shader-art.js). Each fades in only once its first frame is drawn. */
@@ -1547,6 +1549,17 @@ body::before { animation: gridFloat 24s steps(112, end) infinite, gridGlitch 8s 
 .lab-panel__intro span { display: block; }
 .lab-panel__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .lab-video { height: auto; }
+/* Each player with its repo link on its own line below it. */
+.lab-item { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lab-item__repo {
+  align-self: center;
+  font: 400 13px/1.6 var(--font-terminal);
+  color: #7ae2ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(122,226,255,.4);
+  text-underline-offset: 3px;
+}
+.lab-item__repo:hover { color: #c4f4ff; text-decoration-color: currentColor; }
 .lab-video .video-player__controls a {
   color: #7ae2ff;
   text-decoration: underline;

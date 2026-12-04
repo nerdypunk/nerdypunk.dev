@@ -25,7 +25,7 @@
     }
   </script>
   <link rel="stylesheet" href="styles.css?v=20261112">
-  <link rel="stylesheet" href="design.css?v=20261124">
+  <link rel="stylesheet" href="design.css?v=20261203">
   <script type="module" src="assets/ldrs/quantum.js"></script>
   <script src="effects.js?v=20261112" defer></script>
   <script type="module" src="contact-art.js"></script>
@@ -87,20 +87,11 @@
             <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer" aria-label="Twitter">
               <img src="assets/social/twitter.png" alt="Twitter">
             </a>
-            <a href="https://www.twitch.tv/nerdypunkdev" target="_blank" rel="noreferrer" aria-label="Twitch">
-              <img src="assets/social/twitch.png" alt="Twitch">
-            </a>
-            <a href="https://www.youtube.com/@nerdypunkdev" target="_blank" rel="noreferrer" aria-label="YouTube">
-              <img src="assets/social/youtube.png" alt="YouTube">
+            <a href="https://github.com/nerdypunk" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <img src="assets/social/github.png" alt="GitHub">
             </a>
             <a href="mailto:whatsup@nerdypunk.dev" aria-label="Email">
               <img src="assets/social/email.png" alt="Email">
-            </a>
-            <a href="https://ko-fi.com/nerdypunkdev" target="_blank" rel="noreferrer" aria-label="Kofi">
-              <img src="assets/social/kofi.png" alt="Kofi">
-            </a>
-            <a href="https://bsky.app/profile/nerdypunk.dev" target="_blank" rel="noreferrer" aria-label="BlueSky">
-              <img src="assets/social/bluesky.png" alt="BlueSky">
             </a>
             <a href="https://www.linkedin.com/in/tulio-tercero-a0542a123/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
               <img src="assets/social/linkedin.png" alt="LinkedIn">
@@ -123,10 +114,10 @@
                   <p class="hero-panel__eyebrow">WHATSUP, GREAT TO HAVE YOU HERE</p>
                   <p class="hero-panel__tagline">
                     <span class="hero-panel__hello">Hi, I'm Tulio but I go by NerdyPunkDev on the web.</span>
-                    I'm a solo developer who's currently building <a href="https://store.steampowered.com/app/2354580/" target="_blank" rel="noreferrer">Spaceman Memories</a>, a JRPG. Feel free to roam around, if you wanna see my work check out my <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer">Twitter</a> and if you want to read my thoughts check out my <a href="blog.html">blog</a>.
+                    I'm a solo dev building my own JRPG <a href="https://store.steampowered.com/app/2354580/" target="_blank" rel="noreferrer">Spaceman Memories</a>. Feel free to roam around, if you wanna see my work check out my <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer">Twitter</a> or <a href="https://github.com/nerdypunk" target="_blank" rel="noreferrer">GitHub</a>. If you want to read my thoughts check out my <a href="blog.html">blog</a>.
                   </p>
                   <p class="hero-panel__tagline">
-                    I'm also the founder and creator of <a href="https://saintmikenode.org" target="_blank" rel="noreferrer">Saint Mike Node</a>, the <a href="https://nerdypunk.github.io/Honduras-Indie-Game-Showcase/" target="_blank" rel="noreferrer">Honduras Indie Game Showcase</a>, <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Pipodojo</a> and <a href="https://saintmikenode.org/en/todos-en-la-web/directorio/" target="_blank" rel="noreferrer">some other stuff</a>. BTW, I'm also an OpenAI Codex Ambassador lol...
+                    I'm also the founder of <a href="https://saintmikenode.org" target="_blank" rel="noreferrer">Saint Mike Node</a> and the <a href="https://nerdypunk.github.io/Honduras-Indie-Game-Showcase/" target="_blank" rel="noreferrer">Honduras Indie Game Showcase</a>, and creator of <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Pipodojo</a> and <a href="https://saintmikenode.org/en/todos-en-la-web/directorio/" target="_blank" rel="noreferrer">some other stuff</a>. BTW, I'm also an OpenAI Codex Ambassador lol...
                   </p>
                 </div>
               </div>
@@ -166,59 +157,68 @@
             <div class="panel__body">
               <p class="lab-panel__intro"><span>I like to tinker with ideas, even when I don't know where they'll take me.</span> <span>Here are a few of those experiments that grew into real projects.</span></p>
               <div class="lab-panel__grid">
-                <div class="video-player lab-video" aria-label="CopánQuest video">
-                  <div class="video-player__topbar">
-                    <span>Now Playing: CopánQuest</span>
-                    <span>00:54</span>
+                <div class="lab-item">
+                  <div class="video-player lab-video" aria-label="CopánQuest video">
+                    <div class="video-player__topbar">
+                      <span>Now Playing: CopánQuest</span>
+                      <span>00:54</span>
+                    </div>
+                    <div class="video-player__screen">
+                      <button class="lab-video__facade" type="button" data-video-src="Videos/CopanQuest.mp4" aria-label="Play the CopánQuest video">
+                        <img src="Videos/CopanQuest-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                        <span class="lab-video__play" aria-hidden="true"></span>
+                      </button>
+                      <div class="video-player__scanlines" aria-hidden="true"></div>
+                    </div>
+                    <div class="video-player__controls">
+                      <span data-video-status>READY</span>
+                      <span>How CopánQuest is built</span>
+                      <a href="https://copanquest.todosenlaweb.com" target="_blank" rel="noreferrer">Visit site</a>
+                    </div>
                   </div>
-                  <div class="video-player__screen">
-                    <button class="lab-video__facade" type="button" data-video-src="Videos/CopanQuest.mp4" aria-label="Play the CopánQuest video">
-                      <img src="Videos/CopanQuest-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-                      <span class="lab-video__play" aria-hidden="true"></span>
-                    </button>
-                    <div class="video-player__scanlines" aria-hidden="true"></div>
-                  </div>
-                  <div class="video-player__controls">
-                    <span data-video-status>READY</span>
-                    <span>How CopánQuest is built</span>
-                    <a href="https://copanquest.todosenlaweb.com" target="_blank" rel="noreferrer">Visit site</a>
-                  </div>
+                  <a class="lab-item__repo" href="https://github.com/SaintMikeNode/copanquest" target="_blank" rel="noreferrer">Project on GitHub</a>
                 </div>
-                <div class="video-player lab-video" aria-label="Pipodojo video">
-                  <div class="video-player__topbar">
-                    <span>Now Playing: Pipodojo</span>
-                    <span>01:09</span>
+                <div class="lab-item">
+                  <div class="video-player lab-video" aria-label="Pipodojo video">
+                    <div class="video-player__topbar">
+                      <span>Now Playing: Pipodojo</span>
+                      <span>01:09</span>
+                    </div>
+                    <div class="video-player__screen">
+                      <button class="lab-video__facade" type="button" data-video-src="Videos/Pipodojo.mp4" aria-label="Play the Pipodojo video">
+                        <img src="Videos/Pipodojo-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                        <span class="lab-video__play" aria-hidden="true"></span>
+                      </button>
+                      <div class="video-player__scanlines" aria-hidden="true"></div>
+                    </div>
+                    <div class="video-player__controls">
+                      <span data-video-status>READY</span>
+                      <span>Pipodojo demo film</span>
+                      <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Visit site</a>
+                    </div>
                   </div>
-                  <div class="video-player__screen">
-                    <button class="lab-video__facade" type="button" data-video-src="Videos/Pipodojo.mp4" aria-label="Play the Pipodojo video">
-                      <img src="Videos/Pipodojo-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-                      <span class="lab-video__play" aria-hidden="true"></span>
-                    </button>
-                    <div class="video-player__scanlines" aria-hidden="true"></div>
-                  </div>
-                  <div class="video-player__controls">
-                    <span data-video-status>READY</span>
-                    <span>Pipodojo demo film</span>
-                    <a href="https://pipodojo.com/" target="_blank" rel="noreferrer">Visit site</a>
-                  </div>
+                  <a class="lab-item__repo" href="https://github.com/nerdypunk/Pipodojo" target="_blank" rel="noreferrer">Project on GitHub</a>
                 </div>
-                <div class="video-player lab-video" aria-label="ReefQuest video">
-                  <div class="video-player__topbar">
-                    <span>Now Playing: ReefQuest</span>
-                    <span>00:59</span>
+                <div class="lab-item">
+                  <div class="video-player lab-video" aria-label="ReefQuest video">
+                    <div class="video-player__topbar">
+                      <span>Now Playing: ReefQuest</span>
+                      <span>00:59</span>
+                    </div>
+                    <div class="video-player__screen">
+                      <button class="lab-video__facade" type="button" data-video-src="Videos/ReefQuest.mp4" aria-label="Play the ReefQuest video">
+                        <img src="Videos/ReefQuest-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                        <span class="lab-video__play" aria-hidden="true"></span>
+                      </button>
+                      <div class="video-player__scanlines" aria-hidden="true"></div>
+                    </div>
+                    <div class="video-player__controls">
+                      <span data-video-status>READY</span>
+                      <span>ReefQuest demo</span>
+                      <a href="https://reefquest.todosenlaweb.com" target="_blank" rel="noreferrer">Visit site</a>
+                    </div>
                   </div>
-                  <div class="video-player__screen">
-                    <button class="lab-video__facade" type="button" data-video-src="Videos/ReefQuest.mp4" aria-label="Play the ReefQuest video">
-                      <img src="Videos/ReefQuest-poster.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-                      <span class="lab-video__play" aria-hidden="true"></span>
-                    </button>
-                    <div class="video-player__scanlines" aria-hidden="true"></div>
-                  </div>
-                  <div class="video-player__controls">
-                    <span data-video-status>READY</span>
-                    <span>ReefQuest demo</span>
-                    <a href="https://reefquest.todosenlaweb.com" target="_blank" rel="noreferrer">Visit site</a>
-                  </div>
+                  <a class="lab-item__repo" href="https://github.com/SaintMikeNode/reefquest" target="_blank" rel="noreferrer">Project on GitHub</a>
                 </div>
               </div>
             </div>
@@ -308,6 +308,9 @@
               </a>
               <a href="https://twitter.com/NerdyPunkDev" target="_blank" rel="noreferrer" aria-label="Twitter">
                 <img src="assets/social/twitter.png" alt="Twitter">
+              </a>
+              <a href="https://github.com/nerdypunk" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <img src="assets/social/github.png" alt="GitHub">
               </a>
               <a href="https://www.twitch.tv/nerdypunkdev" target="_blank" rel="noreferrer" aria-label="Twitch">
                 <img src="assets/social/twitch.png" alt="Twitch">
